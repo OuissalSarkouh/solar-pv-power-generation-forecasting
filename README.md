@@ -42,7 +42,7 @@ Paths, column names, split dates and site constants are in `src/config.py`. Impo
 
 ## Who does what
 
-| Phase | Person A (data, intraday) | Person B (evaluation, day-ahead) |
+| Phase | Ouissal (data, intraday) | Rim (evaluation, day-ahead) |
 |---|---|---|
 | 1. EDA | `01_eda`: missing data, outliers, frozen readings | `01_eda_patterns`: daily and seasonal patterns, clear vs cloudy days |
 | 2. Preparation | `src/load.py`, `src/clean.py`, `02_preprocessing`, data dictionary | `src/evaluate.py`: metrics, daytime filter, split function |
