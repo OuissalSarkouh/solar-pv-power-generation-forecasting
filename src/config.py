@@ -1,4 +1,4 @@
-"""Constants shared by every module and notebook. Change them only by agreement."""
+#Constants shared by every module and notebook. Change them only by agreement.
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -7,7 +7,7 @@ HOURLY_PARQUET = ROOT / "data" / "processed" / "pv_hourly.parquet"
 FIGURES = ROOT / "reports" / "figures"
 MODELS = ROOT / "models"
 
-# Site
+
 LAT, LON, TZ = -23.76, 133.87, "Australia/Darwin"  # ACST, UTC+9:30, no DST
 CAPACITY_KW = 230.0  # max observed, not the true installed capacity
 

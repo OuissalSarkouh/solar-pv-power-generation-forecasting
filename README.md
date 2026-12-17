@@ -37,11 +37,12 @@ site demand, grid and battery columns are excluded because they would reveal the
 
 | Issue | Treatment |
 |---|---|
-| PV readings frozen at 194.65 kW, day and night, from 2025-09-27 14:05 to 2025-10-01 14:10 | Set to missing |
+| PV meter frozen in 10 periods: the longest from 2025-09-27 14:05 to 2025-10-01 14:10 (stuck at 194.65 kW), and outages on 2025-11-21 and 2025-12-19 | Any 4 or more identical readings in a row are set to missing |
 | About 21 days without most weather measurements, from 2025-01-06 18:15 | Leave as missing |
 | 2 malformed lines and 23 empty columns | Drop |
 | Slightly negative PV at night | Set to 0 |
 | Humidity slightly above 100% (maximum 102.4) | Cap at 100 |
+| 6 weather-station restarts, where every station value reads exactly 0 | Set to missing |
 
 ## Method
 
