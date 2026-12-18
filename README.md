@@ -6,8 +6,6 @@ past weather measurements, and calendar and solar-position features.
 
 **Team:** Ouissal and Rim
 
-**Status:** in progress. The project structure is ready; data preparation is next. Results will be added here.
-
 ## Business problem
 
 PV system operators and energy managers need to know how much solar power will be available in the
