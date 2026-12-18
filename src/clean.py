@@ -42,6 +42,8 @@ def fix_impossible(df):
     # gti and dti come from other sensors and are not affected.
     restart = (df[["ghi", "dhi", "temp_c", "humidity", "wind_dir"]] == 0).all(axis=1)
     df.loc[restart, STATION] = float("nan")
+    # A working meter never reads exactly 0 (about -0.5 kW at night): an exact 0 is a lost reading.
+    df.loc[df["pv_kw"] == 0, "pv_kw"] = float("nan")
     # At night the inverters draw a little power (about -0.5 kW). The site produces 0.
     df["pv_kw"] = df["pv_kw"].clip(lower=0)
     # Humidity cannot be above 100%; the sensor reads up to 102% when saturated.

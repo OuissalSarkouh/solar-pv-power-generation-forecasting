@@ -43,6 +43,7 @@ site demand, grid and battery columns are excluded because they would reveal the
 | Slightly negative PV at night | Set to 0 |
 | Humidity slightly above 100% (maximum 102.4) | Cap at 100 |
 | 6 weather-station restarts, where every station value reads exactly 0 | Set to missing |
+| 6 isolated PV readings of exactly 0 (lost readings; a working meter never reads exactly 0) | Set to missing |
 
 ## Method
 
