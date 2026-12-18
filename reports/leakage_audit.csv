@@ -1,0 +1,33 @@
+scenario,feature,latest_hour_used,forecast_issued_at,margin_hours,available_at_issue_time
+A day-ahead,pv_same_hour_latest,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,pv_same_hour_previous,"day D-1, 17:00","day D, 18:00",24.0,yes
+A day-ahead,pv_same_hour_week,"day D-7, 23:00","day D, 18:00",162.0,yes
+A day-ahead,ghi_same_hour_latest,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,gti_same_hour_latest,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,dhi_same_hour_latest,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,temp_c_same_hour_latest,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,humidity_same_hour_latest,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,rain_mm_same_hour_latest,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,pv_mean_3h_at_issue,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,pv_std_3h_at_issue,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,pv_mean_24h_at_issue,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,pv_std_24h_at_issue,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,pv_energy_at_issue,"day D, 17:00","day D, 18:00",0.0,yes
+A day-ahead,ghi_mean_24h_at_issue,"day D, 17:00","day D, 18:00",0.0,yes
+B intraday,pv_lag_1h,t-1,start of hour t,0.0,yes
+B intraday,pv_lag_2h,t-2,start of hour t,1.0,yes
+B intraday,pv_lag_3h,t-3,start of hour t,2.0,yes
+B intraday,pv_lag_24h,t-24,start of hour t,23.0,yes
+B intraday,pv_mean_3h,t-1,start of hour t,0.0,yes
+B intraday,pv_std_3h,t-1,start of hour t,0.0,yes
+B intraday,pv_mean_24h,t-1,start of hour t,0.0,yes
+B intraday,pv_std_24h,t-1,start of hour t,0.0,yes
+B intraday,ghi_lag_1h,t-1,start of hour t,0.0,yes
+B intraday,gti_lag_1h,t-1,start of hour t,0.0,yes
+B intraday,dhi_lag_1h,t-1,start of hour t,0.0,yes
+B intraday,temp_c_lag_1h,t-1,start of hour t,0.0,yes
+B intraday,humidity_lag_1h,t-1,start of hour t,0.0,yes
+B intraday,rain_mm_lag_1h,t-1,start of hour t,0.0,yes
+C nowcast,ghi_now,t,not a forecast,-1.0,NO
+C nowcast,gti_now,t,not a forecast,-1.0,NO
+C nowcast,temp_c_now,t,not a forecast,-1.0,NO
